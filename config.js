@@ -6,7 +6,7 @@ window.CARD = {
   phone: "404-245-6972",
   email: "smayes.yourtc@gmail.com",
 
-  officePhone: "",   // My Home Group office phone
+  officePhone: "480-685-2760", // My Home Group office phone
   reviewsUrl: "",    // Zillow / Google / Realtor.com review page
   mpiUrl: "",        // mortgage protection insurance link
   facebookUrl: "",

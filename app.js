@@ -21,6 +21,10 @@
   if (C.reviewsUrl) {
     Object.assign($("#reviewBtn"), { href: C.reviewsUrl, target: "_blank", rel: "noopener", textContent: "Read client reviews" });
     $("#reviewText").textContent = "See what past clients have said.";
+  } else {
+    $("#reviewBtn").closest(".panel").remove();
+    $("#share h2").textContent = "Connect & share";
+    $("#share .two").style.gridTemplateColumns = "minmax(0,1fr)";
   }
   if (C.mpiUrl) {
     const b = $("#mpiBtn");
