@@ -1,7 +1,7 @@
 // Everything you might want to change later lives here.
 // Leave a value as "" and the site hides it or shows an honest "ask me" message.
 window.CARD = {
-  siteUrl: "https://smayesyourtc-gif.github.io/stephaniemayes/",
+  siteUrl: "https://card.stephaniemayeshomes.com/",
   name: "Stephanie Mayes",
   phone: "404-245-6972",
   email: "smayes.yourtc@gmail.com",
